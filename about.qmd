@@ -1,0 +1,11 @@
+---
+title: "About"
+---
+
+I'm Veronika — a data scientist working on NLP and LLM systems: retrieval, evaluation,
+agents, and post-training. I write up the engineering decisions and trade-offs behind
+my projects, currently a personal health knowledge graph + copilot (Syncology) and a
+model-behavior lab for post-training small open models against a written policy.
+
+Elsewhere: [GitHub](https://github.com/verapalotai) ·
+[LinkedIn](https://www.linkedin.com/in/veronika-palotai/)

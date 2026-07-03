@@ -1,0 +1,23 @@
+project:
+  type: website
+
+website:
+  title: "Veronika Almady-Palotai"
+  description: "Notes on LLM engineering: knowledge graphs, retrieval, evals, post-training — built in public around women's health data."
+  site-url: https://verapalotai.github.io/blog
+  navbar:
+    right:
+      - href: index.qmd
+        text: Posts
+      - about.qmd
+      - icon: github
+        href: https://github.com/verapalotai
+      - icon: rss
+        href: index.xml
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-overflow: wrap

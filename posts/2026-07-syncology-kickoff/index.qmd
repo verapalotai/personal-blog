@@ -1,0 +1,25 @@
+---
+title: "Chatting with three years of my own health data: why I'm building Syncology"
+date: 2026-07-10
+categories: [syncology, knowledge-graphs, llm-engineering]
+draft: true
+---
+
+<!-- Draft stub — outline to fill in. Publishing rule: methods & metrics, never measurements. -->
+
+## The problem
+
+PMOS (until this May: PCOS) affects ~170M women, and the average patient assembles her
+own picture from scattered lab PDFs, cycle apps, and contradictory advice…
+
+## What I'm building
+
+Personal knowledge graph over labs / cycle / nutrition / activity → benchmarked hybrid
+retrieval over a hormone-health corpus → an agent that shows its work, exposed as an
+MCP server I use from Claude Desktop daily.
+
+## What this series will cover
+
+Entity resolution across two languages, building a retrieval benchmark from scratch,
+fast-vs-slow agentic routing, and post-training a 4B model against a written
+health-advice policy.
